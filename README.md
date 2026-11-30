@@ -198,6 +198,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) and [awesome-php]
 
 #### Google Analytics
 * [Analytify](https://wordpress.org/plugins/wp-analytify/) - Google Analytics Dashboard for WordPress – by Analytify makes simple and complete Google Analytics for everywhere in WordPress (posts, pages and custom post types)
+* [Hitsteps](https://wordpress.org/plugins/hitsteps-visitor-manager/) - Real-time visitor analytics with heatmaps and session recording, plus a WordPress dashboard widget.
 * [MonsterInsights](https://wordpress.org/plugins/google-analytics-for-wordpress/) - MonsterInsights, a complete Google Analytics for WordPress plugin that’s EASY and POWERFUL.
 
 ## Commandline
