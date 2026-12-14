@@ -64,6 +64,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) and [awesome-php]
 * [Gutenberg Migration Guide](https://github.com/danielbachhuber/gutenberg-migration-guide) - A guide for WP developers to migrate their themes and plugins to Gutenberg by showing the Gutenberg equivalents. 
 
 * [Gutenblock](https://github.com/crossfield/gutenblock) - An alternative toolkit for creating block plugins. 
+* [QuillPress](https://github.com/arunpd/quillpress) - Native 3.7 MB SwiftUI macOS WordPress writing studio exporting clean Gutenberg blocks with Media Library search, SEO/AEO/GEO checks, and zero WP plugins required.
 * 
 
 ## Plugins
