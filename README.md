@@ -152,6 +152,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) and [awesome-php]
 *Antispam, prevent brute force, ecc*
 
 * [GoodBye Captcha](https://wordpress.org/plugins/goodbye-captcha/) - An extremely powerful anti-spam plugin that blocks Spam-bots without annoying captcha images.
+* [TrustCaptcha](https://wordpress.org/plugins/trustcaptcha/) - Adds a proof-of-work CAPTCHA to WordPress logins, supported form plugins and WooCommerce checkout.
 * [Lockdown WP Admin](https://wordpress.org/plugins/lockdown-wp-admin/) - Lockdown WP Admin conceals the administration and login screen from intruders. It can hide WordPress Admin (/wp-admin/) and and login (/wp-login.php)
 * [MainWP](https://mainwp.com/) - Self-hosted open source manager for maintaining your WordPress sites from one location.
 * [Stealth Login Page](https://www.wordpress.org/plugins/stealth-login-page/) - Protect your dashboard without editing the .htaccess file -- the FIRST one that completely blocks remote bot login requests.
