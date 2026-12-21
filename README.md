@@ -41,6 +41,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) and [awesome-php]
 ## Themes and Framework
 
 * [_S](https://github.com/automattic/_s) - Hi. I'm a starter theme called _s, or underscores, if you like. I'm a theme meant for hacking so don't use me as a Parent Theme. Instead try turning me into the next, most awesome, WordPress theme out there. That's what I'm here for.
+* [Ada](https://github.com/zerosonesfun/ada) - A free and open source Applicant Tracking System (ATS) for WordPress. Install it as the theme. It was built by Billy Wilcosky who has 20+ years of WordPress development experience and has spent 17+ years in the Talent Acquisition (recruiting) industry working with the ATS.
 * [Bones](http://themble.com/bones/) - An HTML5, Mobile-First starter theme for rapid WordPress development.
 * [Sage](https://roots.io/sage/) - Sage is a WordPress starter theme based on HTML5 Boilerplate, gulp, Bower, and Bootstrap, that will help you make better themes.
 * [WordPlate](https://wordplate.github.io/) - WordPlate tries to simplify the fuzziness around WordPress development.
