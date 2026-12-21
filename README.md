@@ -111,6 +111,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) and [awesome-php]
 * [WordPress Creation Kit](https://wordpress.org/plugins/wck-custom-fields-and-custom-post-types-creator/) - WordPress Creation Kit consists of three tools that can help you create and maintain custom post types, custom taxonomies and most importantly, custom fields and metaboxes for your posts, pages or CPT’s.
 * [MB Custom Post Type](https://wordpress.org/plugins/mb-custom-post-type/) - MB Custom Post Type helps you to create and manage custom post types and custom taxonomies easily in WordPress by providing an easy-to-use interface in the admin area.
 * [Custom Post Type Permalinks](https://wordpress.org/plugins/custom-post-type-permalinks/) - Custom Post Type Permalinks lets you edit the permalink structure of custom post type
+* [Datelark](https://github.com/ElevenMou/Datelark) - Free, block-editor-first events calendar with repeating events, month and list blocks, iCal and Google Calendar links, and an importer from The Events Calendar.
 
 
 #### Installer and Generators
