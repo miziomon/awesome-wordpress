@@ -1,4 +1,13 @@
 # Awesome WordPress
+
+> **This project is closed.** The repository is archived and read-only: it is no longer maintained, and pull requests and issues are no longer accepted.
+>
+> This list was created when finding the right plugin, theme or resource meant browsing hand-curated collections. With AI-driven development, keeping a list like this active no longer makes sense.
+>
+> The content stays online as a historical reference. It has not been updated since 2021, so some links and recommendations may be outdated.
+>
+> Thank you to everyone who contributed, starred and shared it over the years.
+
 A curated list of amazingly awesome WordPress resources, themes, plugins and shiny things.
 
 Inspired by [awesome](https://github.com/sindresorhus/awesome) and [awesome-php](https://github.com/ziadoz/awesome-php).
@@ -248,7 +257,4 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) and [awesome-php]
 
 ## Contributing
 
-We welcome any contributions to the this awesome list! Please send us a pull request.
-
-* For contribution, [fork the project](https://github.com/miziomon/awesome-wordpress/fork)
-* To report a broken link or want to remove one, [use issues](https://github.com/miziomon/awesome-wordpress/issues)
+This project is closed and no longer accepts contributions.
